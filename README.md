@@ -1,34 +1,37 @@
 # First Pull Request
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-A safe sandbox to practice your very first pull request
+A practice sandbox with real things to fix. Unlike add-your-name (which teaches the git loop), this repo teaches the **contribution loop**: find a bug, fix it, explain your fix, get it reviewed.
 
-## 🥋 A safe dojo for your very first pull request
+## What is broken here (on purpose)
 
-Never opened a PR? This repo exists so you can practice without fear of breaking anything. The bot merges valid PRs automatically in seconds.
+This repository deliberately ships small defects. Each one is a genuine first PR:
 
-## 🪜 Steps
+| File | What is wrong | Difficulty |
+|------|---------------|------------|
+| `typos.md` | spelling and grammar mistakes | trivial |
+| `broken_math.py` | functions return wrong results | easy |
+| `messy_table.md` | a malformed markdown table | trivial |
+| `logic_bug.py` | a comparison that is inverted | easy |
 
-1. Fork this repo
-2. Edit [`practice.md`](practice.md) — write anything (your name, a quote, a hello in your language)
-3. Commit → open a PR to this repository
-4. Bot merges it if only `practice.md` changed ✅
+Pick one that is not yet fixed - check open and merged PRs first so you do not duplicate someone else.
 
-## 📚 What you just learned
+## The contribution loop
 
-- The **fork-based workflow** — the standard way open source works
-- How to open a PR, describe a change, and get it merged
-- Where PRs appear in your profile (and yes, it counts for **Pull Shark**)
+1. **Fork and clone** (see add-your-name for the detailed git steps).
+2. **Fix ONE thing.** Not everything - one focused fix is one clean PR.
+3. **Write a real commit message**: `fix: correct addition in broken_math.py` - not `fixed stuff`.
+4. **Open the PR** and fill in the description: what was wrong, how you fixed it, how you verified.
+5. **Respond to review.** If a maintainer asks for a change, that is not rejection - that is the job. Push another commit to the same branch and the PR updates itself.
 
-## ➡️ Next steps
+## What a maintainer actually looks for
 
-- Add your name to [add-your-name](https://github.com/aixisstudio/add-your-name)
-- Find real `good first issue`s: https://goodfirstissue.dev
+- one PR = one logical change
+- the description explains the why, not just the what
+- the author verified their fix (say how!)
+- small and correct beats large and half-right
 
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
+## After your first merge
 
-## License
-
-MIT
+You have everything you need for real projects: the loop is identical at every scale, from this sandbox to the Linux kernel. Go find `good first issue` labels on projects you actually use - they need you more than this sandbox does.
