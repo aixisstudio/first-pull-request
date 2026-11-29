@@ -17,6 +17,10 @@ This repository deliberately ships small defects. Each one is a genuine first PR
 
 Pick one that is not yet fixed - check open and merged PRs first so you do not duplicate someone else.
 
+## Zero-friction option
+
+Just want the mechanics once? Add your name to [`practice.md`](practice.md) in a PR that changes **only that file**: it is merged automatically. The fixes below are reviewed by a human and teach the real loop.
+
 ## The contribution loop
 
 1. **Fork and clone** (see add-your-name for the detailed git steps).
